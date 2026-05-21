@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "QuickBite",
+    "slug": "quickbite-food-delivery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FF6B35"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FF6B35"
+      },
+      "package": "com.quickbite.fooddelivery"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
